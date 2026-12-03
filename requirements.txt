@@ -1,0 +1,10 @@
+torch>=2.3
+open_clip_torch
+numpy
+scipy
+scikit-learn
+pandas
+h5py
+matplotlib
+tqdm
+pyyaml

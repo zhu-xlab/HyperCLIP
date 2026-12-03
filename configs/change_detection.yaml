@@ -1,0 +1,13 @@
+# MLP-probe change detection (Tables IX-XI)
+data_root: data
+output_dir: outputs/change_detection
+feature: projected
+ratios: [0.01, 0.05, 0.10]
+val_ratio: 0.05
+seeds: [42, 43, 44, 45, 46]
+optimizer: adamw
+lr: 1.0e-3
+weight_decay: 1.0e-4
+epochs: 500
+patience: 50
+eval_interval: 1

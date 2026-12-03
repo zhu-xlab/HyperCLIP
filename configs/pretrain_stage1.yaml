@@ -1,0 +1,10 @@
+# Stage 1: material-level spectral-language alignment on pure library spectra
+stage: 1
+data_root: data
+output_dir: checkpoints/stage1
+epochs: 1000
+batch_size: 128
+lr: 3.0e-5
+weight_decay: 0.01
+num_views: 3
+save_every: 50

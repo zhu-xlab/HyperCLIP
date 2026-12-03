@@ -1,0 +1,16 @@
+# Stage 2: compositional alignment on synthetic mixtures, initialized from Stage 1.
+# 200 epochs x 1000 steps x batch 128 = 25.6M mixtures
+stage: 2
+data_root: data
+output_dir: checkpoints/stage2
+init_checkpoint: checkpoints/stage1/checkpoint_epoch_1000.pt
+epochs: 200
+steps_per_epoch: 1000
+batch_size: 128
+lr: 3.0e-5
+weight_decay: 0.01
+num_views: 3
+max_components: 4      # k in {2, 3, 4}
+dirichlet_alpha: 1.0
+save_every: 50
+log_every: 50
