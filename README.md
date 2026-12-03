@@ -55,12 +55,12 @@ No data is redistributed in this repository. Download each dataset from its orig
 
 | Dataset | Used for | Source |
 |---|---|---|
-| USGS Spectral Library v7 (`ASCIIdata_splib07b_cvASD`) | Pretraining | [USGS data release](https://doi.org/10.5066/F7RR1WDJ) |
-| ECOSTRESS Spectral Library v1.0 (all spectra) | Pretraining | [speclib.jpl.nasa.gov](https://speclib.jpl.nasa.gov/download) |
-| Toulouse | Classification | [Toulouse Hyperspectral Data Set](https://www.toulouse-hyperspectral-data-set.com) |
-| Pavia Center, Salinas, KSC, Botswana | Classification | [GIC, Univ. of the Basque Country](https://www.ehu.eus/ccwintco/index.php/Hyperspectral_Remote_Sensing_Scenes) |
-| Samson, Jasper Ridge, Urban | Unmixing | Ground truths by F. Zhu, e.g. via [rslab.ut.ac.ir/data](https://rslab.ut.ac.ir/data) |
-| Santa Barbara, Bay Area, Hermiston | Change detection | [CiTIUS change detection datasets](https://citius.usc.es/t/17) |
+| USGS Spectral Library v7 (`ASCIIdata_splib07b_cvASD`) | Pretraining |(https://doi.org/10.5066/F7RR1WDJ) |
+| ECOSTRESS Spectral Library v1.0 (all spectra) | Pretraining | (https://speclib.jpl.nasa.gov/download) |
+| Toulouse | Classification | (https://www.toulouse-hyperspectral-data-set.com) |
+| Pavia Center, Salinas, KSC, Botswana | Classification | (https://rslab.ut.ac.ir/data) |
+| Samson, Jasper Ridge, Urban | Unmixing | (https://rslab.ut.ac.ir/data) |
+| Santa Barbara, Bay Area, Hermiston | Change detection | (https://gitlab.citius.gal/HPC4RS/ChangeDetectionDataset) |
 
 Expected layout:
 
